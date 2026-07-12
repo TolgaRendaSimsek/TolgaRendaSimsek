@@ -1,6 +1,6 @@
 # Hi, I'm Tolga 👋
 
-Computer Engineering student focused on low level programming and backend systems.
+Computer Engineering student focused on programming and backend systems.
 
 ## 🚀 About Me
 - Currently improving **C programming** and system level concepts
